@@ -1,0 +1,309 @@
+1. Armstrong Number:A number is called an Armstrong Number when the sum of each digit raised to the power of the total number of digits is equal to the original number. 
+Write a Java program to check whether a given number is an Armstrong number or not.
+Example: 153 â†’ Armstrong Numbe
+
+package while_loop_programs_pdf;
+
+public class armstrong_num_check {
+public static void main(String[] args) {
+	int num =3714;
+	int original= num;
+	int sum=0;
+	while(num!=0) {
+		int digit=num%10;
+		sum = sum+ (digit*digit*digit);
+		num = num/10;
+		
+		
+	}
+	if(original==sum)
+		System.out.println(original +":Armstrong number");
+	else
+		System.out.println(original +": Not Armstrong Number");
+}
+}
+----------------------------------------------------------------------------------
+2)A number that remains the same when reversed is called a Palindrome Number.
+
+Write a Java program to check whether a given number is a palindrome or not.
+
+package while_loop_programs_pdf;
+
+public class palindrome_num_or_not_check {
+
+    public static void main(String[] args) {
+
+        int num = 121;
+        int original = num;
+        int sum = 0;
+
+        while (num != 0) {
+
+            int num2 = num % 10;
+
+            sum = (sum * 10) + num2;
+
+            num = num / 10;
+        }
+//    	System.out.println("Reverse Num is:"+sum);
+        if (original == sum) {
+            System.out.println(original + ": Num is palindrome");
+        } else {
+            System.out.println(original + ": not palindrome");
+        }
+    }
+}
+
+
+-----------------------------------------------------------------------------------
+
+3) Neon Number : A Neon Number is a number whose square's digit sum is equal to the original number (e.g., 9 → 9² = 81 → 8 + 1 = 9).
+Write a Java program to check whether a number is a Neon number or not.
+
+package while_loop_programs_pdf;
+
+public class Neon_number {
+ public static void main(String[] args) {
+	int n=12;
+	int temp =n;
+	int sum =0;
+	
+	int square=n*n;
+	while(square>0) {
+		
+		int digit = square%10;
+		sum = sum + digit;
+		square=square/10;
+	}
+	if(temp ==sum) 
+		System.out.print("Yes number is Neon");
+	
+	else
+		System.out.print(" number is NOT  Neon");
+
+}
+ 
+ 
+}
+--------------------------------------------------------------------------------------------
+4. Perfect Number:A number whose sum of proper divisors is equal to the original number (e.g., 6 = 1 + 2 + 3).
+
+Write a Java program to check whether a number is a Perfect number or not.
+package while_loop_programs_pdf;
+
+public class perfect_number_program {
+public static void main(String[] args) {
+	int n = 6;
+	int sum = 0;
+	int i = 1;
+
+	while (i < n) {
+
+	    if (n % i == 0) {
+	        sum = sum + i;
+	    }
+
+	    i++;
+	}
+
+	if (sum == n)
+	    System.out.println(n+ " :Perfect Number");
+	else
+	    System.out.println(n+ ": Not Perfect Number");
+}
+}
+--------------------------------------------------------------------------------------
+
+5. Strong Number:A number whose sum of the factorials of its digits is equal to the original number (e.g., 145).Example: 145 â†’ 1! + 4! + 5! = 145
+
+Write a Java program to check whether a number is a Strong number or not.
+
+package while_loop_programs_pdf;
+
+public class check_Strong_Number {
+
+    public static void main(String[] args) {
+
+        int n = 145;
+        int temp = n;
+        int sum = 0;
+
+        while (temp > 0) {
+
+            int digit = temp % 10;
+            int fact = 1;
+
+            int j = 1;
+
+            while (j <= digit) {
+
+                fact = fact * j;
+                j++;
+            }
+
+            sum = sum + fact;
+
+            temp = temp / 10;
+        }
+
+        if (sum == n) {
+            System.out.println(n + " Strong Number");
+        } else {
+            System.out.println(n + " Not Strong Number");
+        }
+    }
+}
+------------------------------------------------------------------------------------------------
+6. Automorphic Number:A number whose square ends with the same number (e.g., 25² = 625). Example: 25 â†’ 25Â² = 625 (ends with 25)
+Write a Java program to check whether a number is an Automorphic number or not.
+package while_loop_programs_pdf;
+
+public class Automorphic_Number_check {
+   public static void main(String[] args) {
+       int n = 6;
+       int original = n;
+       int square = n * n;
+
+       int temp = n;
+
+       while (temp > 0) {
+
+           int digit = temp % 10;
+
+           if (square % 10 != digit) {
+               break;
+           }
+
+           square = square / 10;
+           temp = temp / 10;
+       }
+
+       if (temp == 0)
+           System.out.println(original + " Automorphic Number");
+       else
+           System.out.println(original + " Not Automorphic Number");
+		
+	
+	
+}
+}
+-------------------------------------------------------------------------------------
+7. Spy Number:  A number whose sum of digits is equal to the product of its digits (e.g., 123 → 1+2+3 = 1×2×3).
+Write a Java program to check whether the sum of digits is equal to the product of digits.
+package while_loop_programs_pdf;
+
+public class Spy_number_check {
+public static void main(String[] args) {
+	int n = 456;
+	int original = n ;
+	int sum =0;
+	int product=1;
+	while (n>0) {
+		 int digit = n %10;
+		 sum = sum + digit;
+		 product=product*digit;
+		 n = n/10;
+	}
+	if(sum==product) {
+		System.out.println(original+ ": is a Spy Number");
+	}else
+		System.out.println(original+ ": Not Spy Number");
+}
+}
+------------------------------------------------------------------------------------------------
+8. Harshad Number:A number that is divisible by the sum of its digits (e.g., 18 → 1+8 = 9, 18÷9 = 2). 
+
+Write a Java program to check whether a number is divisible by the sum of its digits.
+
+package while_loop_programs_pdf;
+
+public class Harshad_number_check {
+public static void main(String[] args) {
+	//A Harshad Number is a number that is completely divisible by the sum of its digits.
+	int n = 18;
+	int original = n ;
+	int sum =0 ;
+	while (n > 0) {
+		int digit = n%10;
+		sum = sum + digit;
+		n = n/10; 
+		
+	}
+	if(original%sum==0)
+		System.out.println(original+ ": Harshad Number");
+	else
+		System.out.println(original+ ":Not Harshad number.");
+}
+
+}
+-----------------------------------------------------------------------------------------
+9. Duck Number: A number that contains at least one zero in it, but does not start with zero (e.g., 1023).
+
+Write a Java program to check whether a number contains at least one zero (excluding leading zeros).
+package while_loop_programs_pdf;
+
+public class duck_number_check {
+  public static void main(String[] args) {
+		
+		int n = 560;
+		int temp = n;
+		int count = 0;
+		
+		while (n > 0) {
+		
+		    int digit = n % 10;
+		
+		    if (digit == 0)
+		        count++;
+		
+		    n = n / 10;
+		}
+		
+		if (count > 0)
+		    System.out.println(temp + ": Duck Number");
+		else
+		    System.out.println(temp + ": Not Duck Number");
+  }
+}
+-------------------------------------------------------------------------------------
+10. Disarium Number:A number whose sum of its digits raised to their respective positions is equal to the original number (e.g., 135 → 1¹ + 3² + 5³ = 135).  
+
+Write a Java program to check whether the sum of its digits raised to their respective positions equals the original number.
+
+
+package while_loop_programs_pdf;
+
+public class Disarium_Number_check {
+
+    public static void main(String[] args) {
+
+        int n = 4556;
+        int temp = n;
+        int sum = 0;
+        int cnt = 0;
+
+        while (n > 0) {
+
+            int digit = n % 10;
+
+            cnt++;
+
+            sum = sum + (int)Math.pow(digit, cnt);
+
+            n = n / 10;
+        }
+
+        if (temp == sum)
+            System.out.println(temp + ": Disarium number");
+        else
+            System.out.println(temp + ": Not Disarium number");
+
+    }
+}
+
+
+
+
+
+
+

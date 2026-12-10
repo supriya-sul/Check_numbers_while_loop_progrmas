@@ -1,0 +1,129 @@
+1) print Armstrong numbers from 1 to 1000,(A number is called an Armstrong Number when the sum of each digit raised to the power of the total number of digits is equal to the original number.)
+
+
+package print_numbers_in_all_format_1_to_10000;
+
+public class armstrong_numbers_print {
+
+    public static void main(String[] args) {
+
+        for (int i = 1; i <= 1000; i++) {
+
+            int sum = 0;
+            int temp = i;
+            int cnt = 0;
+
+ 
+            while (temp > 0) {
+                cnt++;
+                temp = temp / 10;
+            }
+
+            temp = i;
+
+      
+            while (temp > 0) {
+
+                int digit = temp % 10;
+
+                sum = sum + (int) Math.pow(digit, cnt);
+
+                temp = temp / 10;
+            }
+
+            if (i == sum) {
+                System.out.println(i);
+            }
+        }
+    }
+}
+
+----------------------------------------------------------------------
+2) print Palindrome  numbers from 1 to 1000
+palindrome number s only give one snetence menas what that one
+A Palindrome Number is a number that remains the same when its digits are reversed (e.g., 121).
+
+package print_numbers_in_all_format_1_to_10000;
+
+public class print_palindrome_numbers {
+
+    public static void main(String[] args) {
+
+        for (int i = 1; i <= 1000; i++) {
+
+            int sum = 0;
+            int temp = i;
+
+            while (temp > 0) {
+
+                int digit = temp % 10;
+
+                sum = sum * 10 + digit;
+
+                temp = temp / 10;
+            }
+
+            if (i == sum) {
+                System.out.println(i);
+            }
+        }
+    }
+}
+-----------------------------------------------------------------------
+3) print Neon  numbers from 1 to 1000.A Neon Number is a number whose square's digit sum is equal to the original number (e.g., 9 → 9² = 81 → 8 + 1 = 9).
+
+package print_numbers_in_all_format_1_to_10000;
+
+public class neon_numbers_print {
+
+    public static void main(String[] args) {
+
+        for (int i = 1; i <= 1000; i++) {
+
+            int sum = 0;
+            int square = i * i;
+
+            while (square > 0) {
+
+                int digit = square % 10;
+
+                sum = sum + digit;
+
+                square = square / 10;
+            }
+
+            if (i == sum) {
+                System.out.println(i);
+            }
+        }
+    }
+}
+------------------------------------------------------
+4) print Perfect  numbers from 1 to 1000: A number whose sum of proper divisors is equal to the original number (e.g., 6 = 1 + 2 + 3).
+
+package print_numbers_in_all_format_1_to_10000;
+
+public class perferct_nubers_print {
+public static void main(String[] args) {
+//	int n = 6;
+	
+	
+  for(int i = 1;i<=1000;i++ ) {
+     
+      int sum = 0;
+      for(int j =1;j<i;j++) {
+	    if (i % j == 0) {
+	        sum = sum + j;
+	    }
+   }
+
+	if (sum == i)
+	    System.out.println(i);
+	
+}
+}
+}
+
+
+
+
